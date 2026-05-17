@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IBM Watson NLU Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>IBM Watson NLU Analyzer</h1>
+
+        <p class="subtitle">
+            Analyze website sentiment using IBM Watson AI
+        </p>
+
+        <input
+            type="text"
+            id="urlInput"
+            placeholder="Enter Website URL"
+        >
+
+        <button onclick="analyzeURL()">
+            Analyze Website
+        </button>
+
+        <div id="loading"></div>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
